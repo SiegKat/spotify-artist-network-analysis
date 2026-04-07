@@ -1,0 +1,35 @@
+# Data files (too large for git)
+data/*.csv
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Spark
+spark_temp/
+derby.log
+metastore_db/
+
+# Environment
+.env
+.venv/
+env/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Old notebook versions
+Costa_Thiago_Project_1*.ipynb
